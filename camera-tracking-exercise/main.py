@@ -59,7 +59,6 @@ with HandLandmarker.create_from_options(options) as landmarker:
     while cap.isOpened():
         ret, frame = cap.read()
 
-
         if not ret:
             break
 
