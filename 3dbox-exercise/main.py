@@ -43,7 +43,7 @@ def callback(result: HandLandmarkerResult, output_image: mp.Image, timestamp_ms:
         spatial = True
         client.send_message('/azimuth', (hands[0][8].x + hands[0][4].x) / 2)
         client.send_message('/elevation', (hands[0][8].y + hands[0][4].y) / 2)
-
+        client.send_message('/fmfreq', (hands[0][8].z + hands[0][4].z) / 2 * -10 * 5000)
 
 
 options = HandLandmarkerOptions(
@@ -54,6 +54,7 @@ options = HandLandmarkerOptions(
 )
 
 cap = cv2.VideoCapture(0)
+client.send_message('/start', 0)
 
 with HandLandmarker.create_from_options(options) as landmarker:
     while cap.isOpened():
@@ -63,6 +64,7 @@ with HandLandmarker.create_from_options(options) as landmarker:
             break
 
         if cv2.waitKey(1) & 0xFF == ord('q'):
+            client.send_message('/end', 0)
             break
 
         rgb = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)

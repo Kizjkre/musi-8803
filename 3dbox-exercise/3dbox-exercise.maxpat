@@ -40,59 +40,375 @@
 		"assistshowspatchername" : 0,
 		"boxes" : [ 			{
 				"box" : 				{
-					"id" : "obj-63",
-					"maxclass" : "comment",
-					"numinlets" : 1,
-					"numoutlets" : 0,
-					"patching_rect" : [ 607.017538070678711, 150.689440190792084, 150.0, 20.0 ],
-					"text" : "sound synthesis here"
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"id" : "obj-61",
-					"maxclass" : "comment",
-					"numinlets" : 1,
-					"numoutlets" : 0,
-					"patching_rect" : [ 607.017538070678711, 112.180123627185822, 150.0, 20.0 ],
-					"text" : "...more routes here"
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"id" : "obj-59",
-					"maxclass" : "newobj",
+					"id" : "obj-100",
+					"maxclass" : "message",
 					"numinlets" : 2,
 					"numoutlets" : 1,
-					"outlettype" : [ "signal" ],
-					"patching_rect" : [ 607.017538070678711, 186.842103481292725, 66.0, 22.0 ],
-					"text" : "cycle~ 440"
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 416.149066090583801, 149.689440190792084, 116.0, 22.0 ],
+					"text" : "\"Elevation Angle\" $1"
 				}
 
 			}
 , 			{
 				"box" : 				{
-					"id" : "obj-45",
-					"maxclass" : "newobj",
-					"numinlets" : 1,
+					"id" : "obj-99",
+					"maxclass" : "message",
+					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 416.149066090583801, 149.689440190792084, 160.0, 22.0 ],
-					"text" : "sprintf \\\"Elevation Angle\\\" %f"
+					"patching_rect" : [ 250.0, 149.689440190792084, 110.0, 22.0 ],
+					"text" : "\"Azimuth Angle\" $1"
 				}
 
 			}
 , 			{
 				"box" : 				{
-					"id" : "obj-44",
+					"id" : "obj-97",
 					"maxclass" : "newobj",
-					"numinlets" : 1,
+					"numinlets" : 2,
+					"numoutlets" : 2,
+					"outlettype" : [ "", "" ],
+					"patching_rect" : [ 780.0, 111.180123627185822, 77.0, 22.0 ],
+					"text" : "route /fmfreq"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-92",
+					"maxclass" : "message",
+					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 250.0, 149.689440190792084, 154.0, 22.0 ],
-					"text" : "sprintf \\\"Azimuth Angle\\\" %f"
+					"patching_rect" : [ 780.0, 200.0, 67.0, 22.0 ],
+					"text" : "FMFreq $1"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-86",
+					"maxclass" : "newobj",
+					"numinlets" : 2,
+					"numoutlets" : 2,
+					"outlettype" : [ "", "" ],
+					"patching_rect" : [ 688.0, 111.180123627185822, 63.0, 22.0 ],
+					"text" : "route /end"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-84",
+					"maxclass" : "newobj",
+					"numinlets" : 2,
+					"numoutlets" : 2,
+					"outlettype" : [ "", "" ],
+					"patching_rect" : [ 601.0, 111.180123627185822, 66.0, 22.0 ],
+					"text" : "route /start"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-83",
+					"maxclass" : "message",
+					"numinlets" : 2,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 688.0, 149.689440190792084, 32.0, 22.0 ],
+					"text" : "60 0"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-80",
+					"maxclass" : "message",
+					"numinlets" : 2,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 601.0, 149.689440190792084, 45.0, 22.0 ],
+					"text" : "60 127"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-78",
+					"maxclass" : "newobj",
+					"numinlets" : 7,
+					"numoutlets" : 2,
+					"outlettype" : [ "int", "" ],
+					"patching_rect" : [ 601.0, 200.0, 82.0, 22.0 ],
+					"text" : "midiformat"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"autosave" : 1,
+					"bgmode" : 1,
+					"border" : 0,
+					"clickthrough" : 0,
+					"enablehscroll" : 0,
+					"enablevscroll" : 0,
+					"id" : "obj-4",
+					"lockeddragscroll" : 0,
+					"lockedsize" : 0,
+					"maxclass" : "newobj",
+					"numinlets" : 3,
+					"numoutlets" : 4,
+					"offset" : [ 0.0, 0.0 ],
+					"outlettype" : [ "signal", "signal", "", "" ],
+					"patching_rect" : [ 601.0, 254.0, 105.0, 22.0 ],
+					"saved_attribute_attributes" : 					{
+						"valueof" : 						{
+							"parameter_invisible" : 1,
+							"parameter_longname" : "amxd~",
+							"parameter_modmode" : 0,
+							"parameter_shortname" : "amxd~",
+							"parameter_type" : 3
+						}
+
+					}
+,
+					"saved_object_attributes" : 					{
+						"parameter_enable" : 1,
+						"patchername" : "Granulator.amxd",
+						"patchername_fallback" : "~/Documents/CS/Projects/musi8803/3dbox-exercise/Granulator.amxd"
+					}
+,
+					"snapshot" : 					{
+						"filetype" : "C74Snapshot",
+						"version" : 2,
+						"minorversion" : 0,
+						"name" : "snapshotlist",
+						"origin" : "max~",
+						"type" : "list",
+						"subtype" : "Undefined",
+						"embed" : 1,
+						"snapshot" : 						{
+							"name" : "Granulator.amxd",
+							"origname" : "~/Documents/CS/Projects/musi8803/3dbox-exercise/Granulator.amxd",
+							"valuedictionary" : 							{
+								"parameter_values" : 								{
+									"AEnvAmount" : 0.0,
+									"AFilterOn" : 0.0,
+									"AFilterType" : 0.0,
+									"AFreq<Key" : 0.0,
+									"AFreq<Vel" : 0.0,
+									"AFrequency" : 20.0,
+									"AGain" : 0.0,
+									"AMOn" : 0.0,
+									"AResonance" : 0.1,
+									"AmpVoidResidual" : 0.0,
+									"BEnvAmount" : 0.0,
+									"BFilterOn" : 0.0,
+									"BFilterType" : 0.0,
+									"BFreq<Key" : 0.0,
+									"BFreq<Vel" : 0.0,
+									"BFrequency" : 20.0,
+									"BGain" : 0.0,
+									"BResonance" : 0.1,
+									"FM<AuxEnv" : 0.0,
+									"FM<Key" : 0.0,
+									"FM<Vel" : 0.0,
+									"FMAmount" : 98.42519685039376,
+									"FMAmt<Key" : 0.0,
+									"FMFreq" : 2.0,
+									"FMOn" : 1.0,
+									"FilePos" : 0.0,
+									"FilePos<Key" : 0.0,
+									"FilePos<Rnd" : 0.0,
+									"FilterEnvAttack" : 1.0,
+									"FilterEnvDecay" : 30.0,
+									"FilterEnvRelease" : 30.0,
+									"FilterEnvSustain" : 0.0,
+									"FluxusAmount" : 0.0,
+									"FluxusMode" : 0.0,
+									"Grab" : 0.0,
+									"Grain<Key" : 0.0,
+									"Grain<LFO" : 0.0,
+									"Grain<Random" : 0.0,
+									"GrainSize" : 36.803149606299137,
+									"GrainSpread" : 0.0,
+									"Hold" : 0.0,
+									"LFOSlow" : 0.0,
+									"Pos<LFO" : 100.0,
+									"PosLFO<Key" : 0.0,
+									"PosLFOCycle" : 50.0,
+									"PosLFOOn" : 1.0,
+									"PosLFOPhase" : 0.0,
+									"PosLFOTrigger" : 0.0,
+									"PosLFOWave" : 5.0,
+									"ScanCurve" : 0.5,
+									"ScanDistance" : 0.01,
+									"ScanFactor<Key" : 0.0,
+									"ScanFactor<Vel" : 0.0,
+									"ScanOn" : 0.0,
+									"ScanTime" : 25.0,
+									"Spike" : 0.0,
+									"Spike[1]" : 0.0,
+									"Spray" : 0.0,
+									"SprayOn" : 0.0,
+									"SpraySign" : 0.0,
+									"SpraySlope" : 1.0,
+									"Tune" : 0.0,
+									"Tune<Key" : 0.0,
+									"Tune<Rnd" : 0.0,
+									"Tune<Vel" : 0.0,
+									"TuneFine" : 0.0,
+									"View" : 0.0,
+									"Vocies" : 0.0,
+									"Volume" : 0.0,
+									"Volume<Vel" : 0.0,
+									"VolumeEnvAttack" : 1.0,
+									"VolumeEnvDecay" : 10.0,
+									"VolumeEnvRelease" : 10.0,
+									"VolumeEnvSustain" : 0.0,
+									"WindowShape" : 0.0,
+									"WindowSymmetry" : 0.0,
+									"LiveInOn" : 0.0,
+									"blob" : 									{
+										"ErrorReport" : [ 0.0 ],
+										"VZoom" : [ 0.0 ],
+										"dropsample" : [ "Macintosh HD:/Users/tristanpeng/Documents/CS/Projects/musi8803/3dbox-exercise/hydroedited.wav" ],
+										"zoom_factor" : [ 1.0 ]
+									}
+
+								}
+
+							}
+,
+							"active" : 1
+						}
+,
+						"snapshotlist" : 						{
+							"current_snapshot" : 0,
+							"entries" : [ 								{
+									"filetype" : "C74Snapshot",
+									"version" : 2,
+									"minorversion" : 0,
+									"name" : "Granulator.amxd",
+									"origin" : "Granulator.amxd",
+									"type" : "amxd",
+									"subtype" : "Undefined",
+									"embed" : 0,
+									"snapshot" : 									{
+										"name" : "Granulator.amxd",
+										"origname" : "~/Documents/CS/Projects/musi8803/3dbox-exercise/Granulator.amxd",
+										"valuedictionary" : 										{
+											"parameter_values" : 											{
+												"AEnvAmount" : 0.0,
+												"AFilterOn" : 0.0,
+												"AFilterType" : 0.0,
+												"AFreq<Key" : 0.0,
+												"AFreq<Vel" : 0.0,
+												"AFrequency" : 20.0,
+												"AGain" : 0.0,
+												"AMOn" : 0.0,
+												"AResonance" : 0.1,
+												"AmpVoidResidual" : 0.0,
+												"BEnvAmount" : 0.0,
+												"BFilterOn" : 0.0,
+												"BFilterType" : 0.0,
+												"BFreq<Key" : 0.0,
+												"BFreq<Vel" : 0.0,
+												"BFrequency" : 20.0,
+												"BGain" : 0.0,
+												"BResonance" : 0.1,
+												"FM<AuxEnv" : 0.0,
+												"FM<Key" : 0.0,
+												"FM<Vel" : 0.0,
+												"FMAmount" : 98.42519685039376,
+												"FMAmt<Key" : 0.0,
+												"FMFreq" : 2.0,
+												"FMOn" : 1.0,
+												"FilePos" : 0.0,
+												"FilePos<Key" : 0.0,
+												"FilePos<Rnd" : 0.0,
+												"FilterEnvAttack" : 1.0,
+												"FilterEnvDecay" : 30.0,
+												"FilterEnvRelease" : 30.0,
+												"FilterEnvSustain" : 0.0,
+												"FluxusAmount" : 0.0,
+												"FluxusMode" : 0.0,
+												"Grab" : 0.0,
+												"Grain<Key" : 0.0,
+												"Grain<LFO" : 0.0,
+												"Grain<Random" : 0.0,
+												"GrainSize" : 36.803149606299137,
+												"GrainSpread" : 0.0,
+												"Hold" : 0.0,
+												"LFOSlow" : 0.0,
+												"Pos<LFO" : 100.0,
+												"PosLFO<Key" : 0.0,
+												"PosLFOCycle" : 50.0,
+												"PosLFOOn" : 1.0,
+												"PosLFOPhase" : 0.0,
+												"PosLFOTrigger" : 0.0,
+												"PosLFOWave" : 5.0,
+												"ScanCurve" : 0.5,
+												"ScanDistance" : 0.01,
+												"ScanFactor<Key" : 0.0,
+												"ScanFactor<Vel" : 0.0,
+												"ScanOn" : 0.0,
+												"ScanTime" : 25.0,
+												"Spike" : 0.0,
+												"Spike[1]" : 0.0,
+												"Spray" : 0.0,
+												"SprayOn" : 0.0,
+												"SpraySign" : 0.0,
+												"SpraySlope" : 1.0,
+												"Tune" : 0.0,
+												"Tune<Key" : 0.0,
+												"Tune<Rnd" : 0.0,
+												"Tune<Vel" : 0.0,
+												"TuneFine" : 0.0,
+												"View" : 0.0,
+												"Vocies" : 0.0,
+												"Volume" : 0.0,
+												"Volume<Vel" : 0.0,
+												"VolumeEnvAttack" : 1.0,
+												"VolumeEnvDecay" : 10.0,
+												"VolumeEnvRelease" : 10.0,
+												"VolumeEnvSustain" : 0.0,
+												"WindowShape" : 0.0,
+												"WindowSymmetry" : 0.0,
+												"LiveInOn" : 0.0,
+												"blob" : 												{
+													"ErrorReport" : [ 0.0 ],
+													"VZoom" : [ 0.0 ],
+													"dropsample" : [ "Macintosh HD:/Users/tristanpeng/Documents/CS/Projects/musi8803/3dbox-exercise/hydroedited.wav" ],
+													"zoom_factor" : [ 1.0 ]
+												}
+
+											}
+
+										}
+,
+										"active" : 1
+									}
+,
+									"fileref" : 									{
+										"name" : "Granulator.amxd",
+										"filename" : "Granulator.amxd.maxsnap",
+										"filepath" : "~/Documents/Max 8/Snapshots",
+										"filepos" : -1,
+										"snapshotfileid" : "889b4177fe61a17c7199a74fe1ae7f25"
+									}
+
+								}
+ ]
+						}
+
+					}
+,
+					"text" : "amxd~ Granulator",
+					"varname" : "amxd~",
+					"viewvisibility" : 0
 				}
 
 			}
@@ -191,7 +507,7 @@
 							"version" : 1,
 							"isbank" : 0,
 							"isbase64" : 1,
-							"blob" : "3120.CMlaKA....fQPMDZ....ADDaREF..jPA....BPVYlEVcrQG..............................r.8VMjLgr9B...O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOAwFaREDQkM1ajUlb9vCTAIUPMARZj0iHjU1XuQVYx8jbjUlbh.hcgwVck0iHz3BLh7hO7.UPRETSfjFY8HRY3A2axQGQkM1ajUlbh.hcgwVck0iHw3BLh7hO7.UPRETSfjFY8HRY3A2axQGSgk2a0QmHfXWXrUWY8HRLt.iHu3COPEjTA0DHoQVOhjlavUGcOIGYkI2TkQGco41Yh.hcgwVck0iHv3BLh7hO7.UPRETSfjFY8HRcyU1TNMCQh.hcgwVck0iHw3BLh7hO7.UPRETSfjFY8Hxckk1YnQ2bh.hcgwVck0iHw3BLh7hO7vza0Q1bvUVXqUlby4COEwVYsUlazARP5kVa0QGZ8HhL23BLh.RQrUlcgQWZu4VOhzRMt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HRLh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhzhL23BLh.RQrUlcgQWZu4VOhzRMt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HhLh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhzxM03BLh.RQrUlcgQWZu4VOhzRMt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HxLh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhzRLxHiKvHBHEwVY1EFco8la8HRK03BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHzHBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HRKwXCLt.iHfTDakYWXzk1at0iHsTiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhTiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHwXiLt.iHfTDakYWXzk1at0iHsTiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhXiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHwHyMt.iHfTDakYWXzk1at0iHsTiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhbiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iH2TiKvHBHEwVY1EFco8la8HRK03BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iH3HBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HBLt.iHfTDakYWXzk1at0iHxHiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhjiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHsLyLt.iHfTDakYWXzk1at0iHwbiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhDCLh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhzRNv3BLh.RQrUlcgQWZu4VOhHyLt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HRLwHBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HRKwPyMt.iHfTDakYWXzk1at0iHwbiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhDiLh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhDCNv3BLh.RQrUlcgQWZu4VOhHiLt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HRLyHBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HRLzbiKvHBHEwVY1EFco8la8HRL23BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHwPiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iH4.iKvHBHEwVY1EFco8la8HhLy3BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHwTiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHyLiKvHBHEwVY1EFco8la8HRL23BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHwXiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHxHiKvHBHEwVY1EFco8la8HxL23BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHwbiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHsHiLt.iHfTDakYWXzk1at0iHybiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhDCNh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhzRM23BLh.RQrUlcgQWZu4VOhLyMt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HRL4HBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HRKwHyMt.iHfTDakYWXzk1at0iHybiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhHCLh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhzRL0fiKvHBHEwVY1EFco8la8HxL23BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHxDiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHwTyLt.iHfTDakYWXzk1at0iHybiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhHiLh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhDiLy3BLh.RQrUlcgQWZu4VOhLCNt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HhLyHBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HRM23BLh.RQrUlcgQWZu4VOhLyMt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HhLzHBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HBLt.iHfTDakYWXzk1at0iH1.iKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhHSMh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhzRNv3BLh.RQrUlcgQWZu4VOhTCNt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HhL1HBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HRL3.iKvHBHEwVY1EFco8la8HhMv3BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHxbiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iH4.iKvHBHEwVY1EFco8la8HRM33BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHxfiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO77BSuUGYyAWYgsVYxMmO77zTCMzatYVZmAhTkMVYoYWYxA0axQWOhzRLh.xTk4FYkIWRP0iHh.xTk4FYkIGTuIGc8HRKwHBHSUlajUlbOM0PAQFYxU1by0iHuDDarIUPDU1XuQVYx8hHfLUYtQVYxkjazUlb1EFa8HRLv.iHu3COuDDarIUPDU1XuQVYx4C."
+							"blob" : "3120.CMlaKA....fQPMDZ....ADDaREF..jPA....BPVYlEVcrQG..............................r.8VMjLgr9B...O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOAwFaREDQkM1ajUlb9vCTAIUPMARZj0iHjU1XuQVYx8jbjUlbh.hcgwVck0iHz3BLh7hO7.UPRETSfjFY8HRY3A2axQGQkM1ajUlbh.hcgwVck0iHw3BLh7hO7.UPRETSfjFY8HRY3A2axQGSgk2a0QmHfXWXrUWY8HRLt.iHu3COPEjTA0DHoQVOhjlavUGcOIGYkI2TkQGco41Yh.hcgwVck0iHv3BLh7hO7.UPRETSfjFY8HRcyU1TNMCQh.hcgwVck0iHw3BLh7hO7.UPRETSfjFY8Hxckk1YnQ2bh.hcgwVck0iHw3BLh7hO77zTCMzatYVZmAhTkMVYoYWYxA0axQWOhzRLh.xTk4FYkIWRP0iHh.xTk4FYkIGTuIGc8HRKwHBHSUlajUlbOM0PAQFYxU1by0iHuDDarIUPDU1XuQVYx8hHfLUYtQVYxkjazUlb1EFa8HRLv.iHu3COL8VcjMGbkE1ZkI2b9vSQrUVak4FcfDjdo0VczgVOhHyMt.iHfTDakYWXzk1at0iHsTiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhDiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHsHyMt.iHfTDakYWXzk1at0iHsTiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhHiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHsbSMt.iHfTDakYWXzk1at0iHsTiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhLiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHsDiLx3BLh.RQrUlcgQWZu4VOhzRMt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HBMh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhzRL1.iKvHBHEwVY1EFco8la8HRK03BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iH0HBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HRL1HiKvHBHEwVY1EFco8la8HRK03BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iH1HBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HRLxbiKvHBHEwVY1EFco8la8HRK03BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iH2HBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HxM03BLh.RQrUlcgQWZu4VOhzRMt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HBNh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOh.iKvHBHEwVY1EFco8la8HhLx3BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iH4HBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HRKyLiKvHBHEwVY1EFco8la8HRL23BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHw.iHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHsjCLt.iHfTDakYWXzk1at0iHxLiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhDSLh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhzRLzbiKvHBHEwVY1EFco8la8HRL23BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHwHiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHwfCLt.iHfTDakYWXzk1at0iHxHiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhDyLh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhDCM23BLh.RQrUlcgQWZu4VOhDyMt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HRLzHBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HRNv3BLh.RQrUlcgQWZu4VOhHyLt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HRL0HBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HxLy3BLh.RQrUlcgQWZu4VOhDyMt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HRL1HBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HhLx3BLh.RQrUlcgQWZu4VOhLyMt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HRL2HBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HRKxHiKvHBHEwVY1EFco8la8HxL23BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHwfiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHsTyMt.iHfTDakYWXzk1at0iHybiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhDSNh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhzRLxbiKvHBHEwVY1EFco8la8HxL23BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHx.iHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHsDSM33BLh.RQrUlcgQWZu4VOhLyMt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HhLwHBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HRL0LiKvHBHEwVY1EFco8la8HxL23BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHxHiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHwHyLt.iHfTDakYWXzk1at0iHyfiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhHyLh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhTyMt.iHfTDakYWXzk1at0iHybiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhHCMh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOh.iKvHBHEwVY1EFco8la8HhMv3BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHxTiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHsjCLt.iHfTDakYWXzk1at0iH0fiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhHiMh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhDCNv3BLh.RQrUlcgQWZu4VOhXCLt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HhL2HBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HRNv3BLh.RQrUlcgQWZu4VOhTCNt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HhL3HBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COuvza0Q1bvUVXqUlby4COuDDarIUPDU1XuQVYx4C."
 						}
 ,
 						"snapshotlist" : 						{
@@ -213,7 +529,7 @@
 										"version" : 1,
 										"isbank" : 0,
 										"isbase64" : 1,
-										"blob" : "3120.CMlaKA....fQPMDZ....ADDaREF..jPA....BPVYlEVcrQG..............................r.8VMjLgr9B...O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOAwFaREDQkM1ajUlb9vCTAIUPMARZj0iHjU1XuQVYx8jbjUlbh.hcgwVck0iHz3BLh7hO7.UPRETSfjFY8HRY3A2axQGQkM1ajUlbh.hcgwVck0iHw3BLh7hO7.UPRETSfjFY8HRY3A2axQGSgk2a0QmHfXWXrUWY8HRLt.iHu3COPEjTA0DHoQVOhjlavUGcOIGYkI2TkQGco41Yh.hcgwVck0iHv3BLh7hO7.UPRETSfjFY8HRcyU1TNMCQh.hcgwVck0iHw3BLh7hO7.UPRETSfjFY8Hxckk1YnQ2bh.hcgwVck0iHw3BLh7hO7vza0Q1bvUVXqUlby4COEwVYsUlazARP5kVa0QGZ8HhL23BLh.RQrUlcgQWZu4VOhzRMt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HRLh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhzhL23BLh.RQrUlcgQWZu4VOhzRMt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HhLh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhzxM03BLh.RQrUlcgQWZu4VOhzRMt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HxLh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhzRLxHiKvHBHEwVY1EFco8la8HRK03BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHzHBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HRKwXCLt.iHfTDakYWXzk1at0iHsTiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhTiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHwXiLt.iHfTDakYWXzk1at0iHsTiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhXiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHwHyMt.iHfTDakYWXzk1at0iHsTiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhbiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iH2TiKvHBHEwVY1EFco8la8HRK03BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iH3HBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HBLt.iHfTDakYWXzk1at0iHxHiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhjiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHsLyLt.iHfTDakYWXzk1at0iHwbiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhDCLh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhzRNv3BLh.RQrUlcgQWZu4VOhHyLt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HRLwHBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HRKwPyMt.iHfTDakYWXzk1at0iHwbiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhDiLh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhDCNv3BLh.RQrUlcgQWZu4VOhHiLt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HRLyHBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HRLzbiKvHBHEwVY1EFco8la8HRL23BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHwPiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iH4.iKvHBHEwVY1EFco8la8HhLy3BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHwTiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHyLiKvHBHEwVY1EFco8la8HRL23BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHwXiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHxHiKvHBHEwVY1EFco8la8HxL23BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHwbiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHsHiLt.iHfTDakYWXzk1at0iHybiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhDCNh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhzRM23BLh.RQrUlcgQWZu4VOhLyMt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HRL4HBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HRKwHyMt.iHfTDakYWXzk1at0iHybiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhHCLh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhzRL0fiKvHBHEwVY1EFco8la8HxL23BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHxDiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHwTyLt.iHfTDakYWXzk1at0iHybiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhHiLh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhDiLy3BLh.RQrUlcgQWZu4VOhLCNt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HhLyHBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HRM23BLh.RQrUlcgQWZu4VOhLyMt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HhLzHBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HBLt.iHfTDakYWXzk1at0iH1.iKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhHSMh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhzRNv3BLh.RQrUlcgQWZu4VOhTCNt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HhL1HBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HRL3.iKvHBHEwVY1EFco8la8HhMv3BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHxbiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iH4.iKvHBHEwVY1EFco8la8HRM33BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHxfiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO77BSuUGYyAWYgsVYxMmO77zTCMzatYVZmAhTkMVYoYWYxA0axQWOhzRLh.xTk4FYkIWRP0iHh.xTk4FYkIGTuIGc8HRKwHBHSUlajUlbOM0PAQFYxU1by0iHuDDarIUPDU1XuQVYx8hHfLUYtQVYxkjazUlb1EFa8HRLv.iHu3COuDDarIUPDU1XuQVYx4C."
+										"blob" : "3120.CMlaKA....fQPMDZ....ADDaREF..jPA....BPVYlEVcrQG..............................r.8VMjLgr9B...O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOAwFaREDQkM1ajUlb9vCTAIUPMARZj0iHjU1XuQVYx8jbjUlbh.hcgwVck0iHz3BLh7hO7.UPRETSfjFY8HRY3A2axQGQkM1ajUlbh.hcgwVck0iHw3BLh7hO7.UPRETSfjFY8HRY3A2axQGSgk2a0QmHfXWXrUWY8HRLt.iHu3COPEjTA0DHoQVOhjlavUGcOIGYkI2TkQGco41Yh.hcgwVck0iHv3BLh7hO7.UPRETSfjFY8HRcyU1TNMCQh.hcgwVck0iHw3BLh7hO7.UPRETSfjFY8Hxckk1YnQ2bh.hcgwVck0iHw3BLh7hO77zTCMzatYVZmAhTkMVYoYWYxA0axQWOhzRLh.xTk4FYkIWRP0iHh.xTk4FYkIGTuIGc8HRKwHBHSUlajUlbOM0PAQFYxU1by0iHuDDarIUPDU1XuQVYx8hHfLUYtQVYxkjazUlb1EFa8HRLv.iHu3COL8VcjMGbkE1ZkI2b9vSQrUVak4FcfDjdo0VczgVOhHyMt.iHfTDakYWXzk1at0iHsTiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhDiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHsHyMt.iHfTDakYWXzk1at0iHsTiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhHiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHsbSMt.iHfTDakYWXzk1at0iHsTiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhLiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHsDiLx3BLh.RQrUlcgQWZu4VOhzRMt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HBMh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhzRL1.iKvHBHEwVY1EFco8la8HRK03BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iH0HBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HRL1HiKvHBHEwVY1EFco8la8HRK03BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iH1HBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HRLxbiKvHBHEwVY1EFco8la8HRK03BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iH2HBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HxM03BLh.RQrUlcgQWZu4VOhzRMt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HBNh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOh.iKvHBHEwVY1EFco8la8HhLx3BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iH4HBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HRKyLiKvHBHEwVY1EFco8la8HRL23BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHw.iHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHsjCLt.iHfTDakYWXzk1at0iHxLiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhDSLh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhzRLzbiKvHBHEwVY1EFco8la8HRL23BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHwHiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHwfCLt.iHfTDakYWXzk1at0iHxHiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhDyLh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhDCM23BLh.RQrUlcgQWZu4VOhDyMt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HRLzHBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HRNv3BLh.RQrUlcgQWZu4VOhHyLt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HRL0HBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HxLy3BLh.RQrUlcgQWZu4VOhDyMt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HRL1HBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HhLx3BLh.RQrUlcgQWZu4VOhLyMt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HRL2HBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HRKxHiKvHBHEwVY1EFco8la8HxL23BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHwfiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHsTyMt.iHfTDakYWXzk1at0iHybiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhDSNh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhzRLxbiKvHBHEwVY1EFco8la8HxL23BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHx.iHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHsDSM33BLh.RQrUlcgQWZu4VOhLyMt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HhLwHBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HRL0LiKvHBHEwVY1EFco8la8HxL23BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHxHiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHwHyLt.iHfTDakYWXzk1at0iHyfiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhHyLh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhTyMt.iHfTDakYWXzk1at0iHybiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhHCMh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOh.iKvHBHEwVY1EFco8la8HhMv3BLh.hTgQVZ0MWOhDiKvHBHCgVXt4VYr0iHxTiHfjTagcVZtElb40iHvHBHGEVZt0iHw3BLh7hO7TDak0VYtQGHAoWZsUGcn0iHsjCLt.iHfTDakYWXzk1at0iH0fiKvHBHREFYoU2b8HRLt.iHfLDZg4lakwVOhHiMh.RRsE1Yo4VXxkWOh.iHfbTXo4VOhDiKvHxK9vSQrUVak4FcfDjdo0VczgVOhDCNv3BLh.RQrUlcgQWZu4VOhXCLt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HhL2HBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COEwVYsUlazARP5kVa0QGZ8HRNv3BLh.RQrUlcgQWZu4VOhTCNt.iHfHUXjkVcy0iHw3BLh.xPnElatUFa8HhL3HBHI0VXmklagIWd8HBLh.xQgkla8HRLt.iHu3COuvza0Q1bvUVXqUlby4COuDDarIUPDU1XuQVYx4C."
 									}
 ,
 									"fileref" : 									{
@@ -359,6 +675,8 @@
 					"numinlets" : 1,
 					"numoutlets" : 0,
 					"patching_rect" : [ 82.539683818817139, 338.451698899269104, 150.0, 20.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 82.539683818817139, 338.451698899269104, 150.0, 20.0 ],
 					"text" : "Binaural"
 				}
 
@@ -370,6 +688,8 @@
 					"numinlets" : 1,
 					"numoutlets" : 0,
 					"patching_rect" : [ 82.539683818817139, 323.372333586215973, 150.0, 20.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 82.539683818817139, 323.372333586215973, 150.0, 20.0 ],
 					"text" : "AllRAD"
 				}
 
@@ -381,6 +701,8 @@
 					"numinlets" : 1,
 					"numoutlets" : 0,
 					"patching_rect" : [ 82.539683818817139, 308.292968273162842, 150.0, 20.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 82.539683818817139, 308.292968273162842, 150.0, 20.0 ],
 					"text" : "Off"
 				}
 
@@ -396,8 +718,10 @@
 					"outlettype" : [ "" ],
 					"parameter_enable" : 0,
 					"patching_rect" : [ 62.698413670063019, 308.292968273162842, 18.0, 50.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 62.698413670063019, 308.292968273162842, 18.0, 50.0 ],
 					"size" : 3,
-					"value" : 1
+					"value" : 2
 				}
 
 			}
@@ -464,7 +788,7 @@
 							"version" : 1,
 							"isbank" : 0,
 							"isbase64" : 1,
-							"blob" : "723.CMlaKA....fQPMDZ....ALEcE4F.APfA....A........................................HvkVMjLg3n....O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOSQWYxU1aE41XuQVYx4COPEjTA0DHoQVOhDldo0VczglHfXWXrUWY8HhL33xMxjSN4TyMxbSMyjCL1HxK9vCTAIUPMARZj0iHkwVY1EFco8lah.hcgwVck0iHwDCMtjSM4jSNwPSM0.yM3DiHu3COPEjTA0DHoQVOhfVZmgVT0EFaoQWdh.hcgwVck0iHv3BLh7hO7.UPRETSfjFY8HxaxQVYxMUYzQWZtclHfXWXrUWY8HBLt.iHu3COPEjTA0DHoQVOhD2ch.hcgwVck0iHv3RMxDCLv.CL3biL1DiLh7hO7.UPRETSfjFY8HRb3IBH1EFa0UVOh.iKx.SNv.CLvTSLvHSL0bSM4HxK9vCTAIUPMARZj0iHwkmHfXWXrUWY8HRKv3BNwXSN4jSN2DCN1XiMvbyMh7hO7.UPRETSfjFY8HRb5IBH1EFa0UVOh.iKwLyLv.CLvXCL4DSM4PyMh7hO7.UPRETSfjFY8HhbuwFah.hcgwVck0iHsPiKvHyLyDyL0HiLyLCN3XyMk0hMh7hO7.UPRETSfjFY8HRcyU1TNMCQh.hcgwVck0iHw3BLh7hO7.UPRETSfjFY8HxcoQFcnIBH1EFa0UVOhzBNt.CM1XiL2.CMzXyM2byLzTVK1HxK9vySSMzPu4lYocFHRU1XkklckIGTuIGc8HRKwHBHSUlajUlbIAUOhHBHSUlajUlbP8lbz0iHsDiHfLUYtQVYx8zTCEDYjIWYyMWOh7xTzUlbk8VQtM1ajUlbuHBHSUlajUlbI4FckImcgwVOhDCLvHxK9vyKSQWYxU1aE41XuQVYx4C."
+							"blob" : "726.CMlaKA....fQPMDZ....ALEcE4F.APfA....A........................................HflVMjLgDo....O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOSQWYxU1aE41XuQVYx4COPEjTA0DHoQVOhDldo0VczglHfXWXrUWY8HBNx3BNzjSN4.CNzPyMxXSM1HxK9vCTAIUPMARZj0iHkwVY1EFco8lah.hcgwVck0iH3biKvXSN4jiLvXSMzHSN1jiHu3COPEjTA0DHoQVOhfVZmgVT0EFaoQWdh.hcgwVck0iHv3BLh7hO7.UPRETSfjFY8HxaxQVYxMUYzQWZtclHfXWXrUWY8HBLt.iHu3COPEjTA0DHoQVOhD2ch.hcgwVck0iHv3RMzPCLv.CL3jSL1fSMzfiMh7hO7.UPRETSfjFY8HRb3IBH1EFa0UVOh.iKzTiMv.CLvTSN3PyLvXyLzHxK9vCTAIUPMARZj0iHwkmHfXWXrUWY8HRKv3RMwTSN4jSN2HCNx.iL3HiHu3COPEjTA0DHoQVOhDmdh.hcgwVck0iHv3BM3.CLv.CL2fiM2fSLyDSLh7hO7.UPRETSfjFY8HhbuwFah.hcgwVck0iHsPiKvHyLyDyL0HiLyLCN3XyMk0hMh7hO7.UPRETSfjFY8HRcyU1TNMCQh.hcgwVck0iHw3BLh7hO7.UPRETSfjFY8HxcoQFcnIBH1EFa0UVOhzBNt.CM1XiL2.CMzXyM2byLzTVK1HxK9vySSMzPu4lYocFHRU1XkklckIGTuIGc8HRKwHBHSUlajUlbIAUOhHBHSUlajUlbP8lbz0iHsDiHfLUYtQVYx8zTCEDYjIWYyMWOh7xTzUlbk8VQtM1ajUlbuHBHSUlajUlbI4FckImcgwVOhDCLvHxK9vyKSQWYxU1aE41XuQVYx4C."
 						}
 ,
 						"snapshotlist" : 						{
@@ -486,7 +810,7 @@
 										"version" : 1,
 										"isbank" : 0,
 										"isbase64" : 1,
-										"blob" : "723.CMlaKA....fQPMDZ....ALEcE4F.APfA....A........................................HvkVMjLg3n....O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOSQWYxU1aE41XuQVYx4COPEjTA0DHoQVOhDldo0VczglHfXWXrUWY8HhL33xMxjSN4TyMxbSMyjCL1HxK9vCTAIUPMARZj0iHkwVY1EFco8lah.hcgwVck0iHwDCMtjSM4jSNwPSM0.yM3DiHu3COPEjTA0DHoQVOhfVZmgVT0EFaoQWdh.hcgwVck0iHv3BLh7hO7.UPRETSfjFY8HxaxQVYxMUYzQWZtclHfXWXrUWY8HBLt.iHu3COPEjTA0DHoQVOhD2ch.hcgwVck0iHv3RMxDCLv.CL3biL1DiLh7hO7.UPRETSfjFY8HRb3IBH1EFa0UVOh.iKx.SNv.CLvTSLvHSL0bSM4HxK9vCTAIUPMARZj0iHwkmHfXWXrUWY8HRKv3BNwXSN4jSN2DCN1XiMvbyMh7hO7.UPRETSfjFY8HRb5IBH1EFa0UVOh.iKwLyLv.CLvXCL4DSM4PyMh7hO7.UPRETSfjFY8HhbuwFah.hcgwVck0iHsPiKvHyLyDyL0HiLyLCN3XyMk0hMh7hO7.UPRETSfjFY8HRcyU1TNMCQh.hcgwVck0iHw3BLh7hO7.UPRETSfjFY8HxcoQFcnIBH1EFa0UVOhzBNt.CM1XiL2.CMzXyM2byLzTVK1HxK9vySSMzPu4lYocFHRU1XkklckIGTuIGc8HRKwHBHSUlajUlbIAUOhHBHSUlajUlbP8lbz0iHsDiHfLUYtQVYx8zTCEDYjIWYyMWOh7xTzUlbk8VQtM1ajUlbuHBHSUlajUlbI4FckImcgwVOhDCLvHxK9vyKSQWYxU1aE41XuQVYx4C."
+										"blob" : "726.CMlaKA....fQPMDZ....ALEcE4F.APfA....A........................................HflVMjLgDo....O+fWarAhckI2bo8la8HRLt.iHfTlai8FYo41Y8HRUTYTK3HxO9.BOSQWYxU1aE41XuQVYx4COPEjTA0DHoQVOhDldo0VczglHfXWXrUWY8HBNx3BNzjSN4.CNzPyMxXSM1HxK9vCTAIUPMARZj0iHkwVY1EFco8lah.hcgwVck0iH3biKvXSN4jiLvXSMzHSN1jiHu3COPEjTA0DHoQVOhfVZmgVT0EFaoQWdh.hcgwVck0iHv3BLh7hO7.UPRETSfjFY8HxaxQVYxMUYzQWZtclHfXWXrUWY8HBLt.iHu3COPEjTA0DHoQVOhD2ch.hcgwVck0iHv3RMzPCLv.CL3jSL1fSMzfiMh7hO7.UPRETSfjFY8HRb3IBH1EFa0UVOh.iKzTiMv.CLvTSN3PyLvXyLzHxK9vCTAIUPMARZj0iHwkmHfXWXrUWY8HRKv3RMwTSN4jSN2HCNx.iL3HiHu3COPEjTA0DHoQVOhDmdh.hcgwVck0iHv3BM3.CLv.CL2fiM2fSLyDSLh7hO7.UPRETSfjFY8HhbuwFah.hcgwVck0iHsPiKvHyLyDyL0HiLyLCN3XyMk0hMh7hO7.UPRETSfjFY8HRcyU1TNMCQh.hcgwVck0iHw3BLh7hO7.UPRETSfjFY8HxcoQFcnIBH1EFa0UVOhzBNt.CM1XiL2.CMzXyM2byLzTVK1HxK9vySSMzPu4lYocFHRU1XkklckIGTuIGc8HRKwHBHSUlajUlbIAUOhHBHSUlajUlbP8lbz0iHsDiHfLUYtQVYx8zTCEDYjIWYyMWOh7xTzUlbk8VQtM1ajUlbuHBHSUlajUlbI4FckImcgwVOhDCLvHxK9vyKSQWYxU1aE41XuQVYx4C."
 									}
 ,
 									"fileref" : 									{
@@ -515,7 +839,9 @@
 					"maxclass" : "mc.ezdac~",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 250.0, 541.0, 45.0, 45.0 ]
+					"patching_rect" : [ 250.0, 541.0, 45.0, 45.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 250.0, 541.0, 45.0, 45.0 ]
 				}
 
 			}
@@ -535,7 +861,7 @@
 		"lines" : [ 			{
 				"patchline" : 				{
 					"destination" : [ "obj-38", 0 ],
-					"order" : 1,
+					"order" : 4,
 					"source" : [ "obj-1", 0 ]
 				}
 
@@ -543,8 +869,39 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-39", 0 ],
+					"order" : 3,
+					"source" : [ "obj-1", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-84", 0 ],
+					"order" : 2,
+					"source" : [ "obj-1", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-86", 0 ],
+					"order" : 1,
+					"source" : [ "obj-1", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-97", 0 ],
 					"order" : 0,
 					"source" : [ "obj-1", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-7", 0 ],
+					"source" : [ "obj-100", 0 ]
 				}
 
 			}
@@ -1334,14 +1691,14 @@
 			}
 , 			{
 				"patchline" : 				{
-					"destination" : [ "obj-44", 0 ],
+					"destination" : [ "obj-99", 0 ],
 					"source" : [ "obj-38", 0 ]
 				}
 
 			}
 , 			{
 				"patchline" : 				{
-					"destination" : [ "obj-45", 0 ],
+					"destination" : [ "obj-100", 0 ],
 					"source" : [ "obj-39", 0 ]
 				}
 
@@ -1349,21 +1706,14 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-7", 0 ],
-					"source" : [ "obj-44", 0 ]
+					"source" : [ "obj-4", 1 ]
 				}
 
 			}
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-7", 0 ],
-					"source" : [ "obj-45", 0 ]
-				}
-
-			}
-, 			{
-				"patchline" : 				{
-					"destination" : [ "obj-7", 0 ],
-					"source" : [ "obj-59", 0 ]
+					"source" : [ "obj-4", 0 ]
 				}
 
 			}
@@ -1371,6 +1721,13 @@
 				"patchline" : 				{
 					"destination" : [ "obj-8", 1 ],
 					"source" : [ "obj-7", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-4", 2 ],
+					"source" : [ "obj-78", 0 ]
 				}
 
 			}
@@ -1390,8 +1747,57 @@
 			}
 , 			{
 				"patchline" : 				{
+					"destination" : [ "obj-78", 0 ],
+					"source" : [ "obj-80", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-78", 0 ],
+					"source" : [ "obj-83", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-80", 0 ],
+					"source" : [ "obj-84", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-83", 0 ],
+					"source" : [ "obj-86", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
 					"destination" : [ "obj-8", 0 ],
 					"source" : [ "obj-9", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-4", 0 ],
+					"source" : [ "obj-92", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-92", 0 ],
+					"source" : [ "obj-97", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-7", 0 ],
+					"source" : [ "obj-99", 0 ]
 				}
 
 			}
@@ -1399,6 +1805,7 @@
 		"parameters" : 		{
 			"obj-28" : [ "vst~", "vst~", 0 ],
 			"obj-34" : [ "vst~[1]", "vst~[1]", 0 ],
+			"obj-4" : [ "amxd~", "amxd~", 0 ],
 			"obj-7" : [ "vst~[16]", "vst~[16]", 0 ],
 			"parameterbanks" : 			{
 				"0" : 				{
@@ -1427,10 +1834,44 @@
 				"implicit" : 1
 			}
 , 			{
+				"name" : "Granulator.amxd",
+				"bootpath" : "~/Documents/CS/Projects/musi8803/3dbox-exercise",
+				"patcherrelativepath" : ".",
+				"type" : "amxd",
+				"implicit" : 1
+			}
+, 			{
+				"name" : "Granulator.amxd.maxsnap",
+				"bootpath" : "~/Documents/Max 8/Snapshots",
+				"patcherrelativepath" : "../../../../Max 8/Snapshots",
+				"type" : "mx@s",
+				"implicit" : 1
+			}
+, 			{
 				"name" : "StereoEncoder.maxsnap",
 				"bootpath" : "~/Documents/Max 8/Snapshots",
 				"patcherrelativepath" : "../../../../Max 8/Snapshots",
 				"type" : "mx@s",
+				"implicit" : 1
+			}
+, 			{
+				"name" : "minsecmil.js",
+				"type" : "TEXT",
+				"implicit" : 1
+			}
+, 			{
+				"name" : "ml-gr-lfo.js",
+				"type" : "TEXT",
+				"implicit" : 1
+			}
+, 			{
+				"name" : "ml-gr-show.js",
+				"type" : "TEXT",
+				"implicit" : 1
+			}
+, 			{
+				"name" : "ml.granulator.zoom120518.js",
+				"type" : "TEXT",
 				"implicit" : 1
 			}
  ],
