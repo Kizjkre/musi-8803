@@ -274,7 +274,7 @@
 									"blob" : 									{
 										"ErrorReport" : [ 0.0 ],
 										"VZoom" : [ 0.0 ],
-										"dropsample" : [ "Macintosh HD:/Users/tristanpeng/Documents/CS/Projects/musi8803/3dbox-exercise/hydroedited.wav" ],
+										"dropsample" : [ "" ],
 										"zoom_factor" : [ 1.0 ]
 									}
 
@@ -381,7 +381,7 @@
 												"blob" : 												{
 													"ErrorReport" : [ 0.0 ],
 													"VZoom" : [ 0.0 ],
-													"dropsample" : [ "Macintosh HD:/Users/tristanpeng/Documents/CS/Projects/musi8803/3dbox-exercise/hydroedited.wav" ],
+													"dropsample" : [ "" ],
 													"zoom_factor" : [ 1.0 ]
 												}
 
