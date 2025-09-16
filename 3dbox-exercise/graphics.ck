@@ -26,24 +26,18 @@ spork ~ osc();
 // REF: https://youtu.be/rSKMYc1CQHE
 
 //GG.fullscreen();
-//@(0, 0, 0.3) => GG.scene().backgroundColor;
+(1.0 / 60)::second => dur frameRate;
 
-// @(-3.5, 3.5) => vec2 xlim;
-// @(-2.5, 2.5) => vec2 ylim;
 @(-1.5, 1.5) => vec2 xlim;
 @(-1.5, 1.5) => vec2 ylim;
 24 => int GRID_SIZE;
 
 vec2 FORCES[GRID_SIZE][GRID_SIZE];
-float DENSITY[GRID_SIZE + 1][GRID_SIZE + 1];
+float DENSITY[GRID_SIZE][GRID_SIZE];
 GPlane GRID[GRID_SIZE][GRID_SIZE];
 
 0.01 => float VISCOSITY;
-VISCOSITY / 10000 => float FRICTION;
-for (int i; i < GRID_SIZE + 1; i++) {
-  1 => DENSITY[i][GRID_SIZE];
-  1 => DENSITY[GRID_SIZE][i];
-}
+VISCOSITY / 50000 => float FRICTION;
 
 GGen ggrid --> GG.scene();
 
@@ -71,7 +65,7 @@ fun void simulate() {
   float delta[GRID_SIZE][GRID_SIZE];
 
   while (true) {
-    10::ms => now;
+    frameRate => now;
 
     for (int i; i < GRID_SIZE; i++) {
       for (int j; j < GRID_SIZE; j++) {
@@ -84,8 +78,6 @@ fun void simulate() {
         if (jprev < 0) j => jprev;
         if (inext >= GRID_SIZE) i => inext;
         if (jnext >= GRID_SIZE) j => jnext;
-        // if (iprev < 0) GRID_SIZE => iprev;
-        // if (jprev < 0) GRID_SIZE => jprev;
 
         float sum;
         DENSITY[iprev][jprev] - DENSITY[i][j] +=> sum;
@@ -127,14 +119,14 @@ fun void bloom() {
   benv.keyOn();
   while (now - start < benv.attackTime()) {
     BLOOM_INTENSITY * benv.value() => bloom_pass.intensity;
-    samp => now;
+    frameRate => now;
   }
 
   now => start;
   benv.keyOff();
   while (now - start < benv.releaseTime()) {
     BLOOM_INTENSITY * benv.value() => bloom_pass.intensity;
-    samp => now;
+    frameRate => now;
   }
 }
 
@@ -150,6 +142,4 @@ spork ~ simulate();
 spork ~ droplet();
 spork ~ t();
 
-while (true) {
-  GG.nextFrame() => now;
-}
+while (true) GG.nextFrame() => now;
