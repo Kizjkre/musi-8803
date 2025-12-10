@@ -1,2 +1,0 @@
-# 3DBox Exercise
-## Demo [Link](https://gtvault-my.sharepoint.com/:v:/g/personal/tpeng47_gatech_edu/EexPKIbbX2dPoIn6-3hV9bcBRxBs63la8nd3ydXX1oosrw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=wi4LOF)
